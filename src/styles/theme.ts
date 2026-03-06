@@ -1,9 +1,9 @@
 export const theme = {
     colors: {
-        bg: "#f5f0e8",      // beige page background
-        header: "#0b1f3a",  // dark blue
-        nav: "#102a4d",     // slightly lighter blue
-        main: "#efe4d0",    // beige panel
+        bg: "#f5f0e8",
+        header: "#0b1f3a",
+        nav: "#102a4d",
+        main: "#efe4d0",
         textLight: "#f5f0e8",
         textDark: "#0b1f3a",
         danger: "#b00020",
